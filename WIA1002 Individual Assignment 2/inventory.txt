@@ -1,0 +1,14 @@
+1,Apple,2.5,80
+2,Banana,1.2,90
+3,Milk,5.0,15
+4,Bread,3.5,5
+5,Eggs,6.0,40
+6,Cheese,12.0,5
+7,Chicken Breast,15.5,25
+8,Rice,20.0,10
+9,Pasta,4.0,60
+10,Orange Juice,8.5,30
+11,Yogurt,8.0,80
+12,Spaghetti,15.0,80
+13,Ramen,20.0,20
+14,Maggie,4.5,50
